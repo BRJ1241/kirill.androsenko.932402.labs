@@ -1,0 +1,17 @@
+{
+  "name": "shopping-list-api",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №7 — Список покупок (вариант 17)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
